@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "TESPA: Adapting Temporal Knowledge Graph Extrapolation Models for Event Set Prediction"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Zizheng
+  - family-names: Hu
+    given-names: Juncheng
+  - family-names: Lyu
+    given-names: Kedi
+  - family-names: Li
+    given-names: Yingji
+  - family-names: Chi
+    given-names: Ling
+  - family-names: Hu
+    given-names: Liang
+repository-code: "https://github.com/HwangZizheng/TESPA"
+url: "https://github.com/HwangZizheng/TESPA"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-08"
+keywords:
+  - temporal knowledge graph
+  - knowledge graph extrapolation
+  - event set prediction
+  - model adaptation

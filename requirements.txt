@@ -1,0 +1,11 @@
+# Core dependencies for the TESPA adapter and the RE-NET / EvoKG evaluator.
+numpy>=1.24
+scipy>=1.10
+
+# Only needed for the local INFER pipeline (training and graph export).
+# ComplEx fitting and graph export use CUDA by default; CPU-only is possible
+# but slow.
+torch>=2.0
+
+# Only needed when exporting INFER graphs with 20,000 or more entities.
+zstandard>=0.21

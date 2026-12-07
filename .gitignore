@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build artefacts
+build/
+dist/
+*.so
+*.o
+infer_score
+infer_score.exe
+
+# Experiment outputs: facts, rankings, rulebooks, model weights, work dirs
+WORK/
+work/
+data/
+*.npz
+*.pth
+*.model
+*.json.gz
+*.csv.gz
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
